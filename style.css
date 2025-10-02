@@ -1,0 +1,60 @@
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #2193b0, #6dd5ed);
+  color: #fff;
+  text-align: center;
+  padding: 50px;
+  transition: background 1s ease;
+}
+
+.weather-container {
+  background: rgba(0, 0, 0, 0.4);
+  padding: 20px;
+  border-radius: 12px;
+  display: inline-block;
+  width: 320px;
+}
+
+input {
+  padding: 10px;
+  width: 70%;
+  border: none;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+button {
+  padding: 10px 15px;
+  border: none;
+  background: #ff9800;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  margin: 5px;
+}
+
+button:hover {
+  background: #e68900;
+}
+
+.result, .forecast {
+  margin-top: 20px;
+  font-size: 16px;
+}
+
+.loader {
+  display: none;
+  margin-top: 15px;
+  font-size: 18px;
+  color: #ffeb3b;
+}
+
+/* Forecast cards */
+.forecast-card {
+  background: rgba(255, 255, 255, 0.2);
+  padding: 10px;
+  margin: 5px;
+  border-radius: 8px;
+  display: inline-block;
+  width: 80px;
+}
